@@ -3,6 +3,13 @@
 All notable changes to `framework-appium` (`vn.ots.qc.mobile:appium-framework` and modules) are documented in this file.
 Adheres to [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.3.1] - 2026-12-10
+
+### Changed
+- **Updated AI Rules & Skills**:
+  - `ai-coding-standard.md` & `run-and-triage/SKILL.md`: Synced **Sequential Cross-Layer Execution & Worker Isolation** rule (never run API and UI suites concurrently on the same shared environment).
+  - `ui-testing-standards.md`: Synced **Export / Download Content Verification** rule requiring content parsing and zero-secret-leak assertions.
+
 ## [3.3.0] - 2026-12-02
 
 ### Added
